@@ -12,11 +12,11 @@ An admin can delete a user.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1QKH5JE7j4OMeBMHvnfuHc1vFkho4qb51/view)
+:video_camera: [full video](https://drive.google.com/file/d/1TBgT_qw0YrHFCb9rnqcEJqJb0XCwNuQB/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1QKH5JE7j4OMeBMHvnfuHc1vFkho4qb51/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1TBgT_qw0YrHFCb9rnqcEJqJb0XCwNuQB/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1QKH5JE7j4OMeBMHvnfuHc1v
 
 ### User UI Flow
 
-Video timestamp: [0:25](https://drive.google.com/file/d/1QKH5JE7j4OMeBMHvnfuHc1vFkho4qb51/view?t=35s)
+Video timestamp: [0:20](https://drive.google.com/file/d/1TBgT_qw0YrHFCb9rnqcEJqJb0XCwNuQB/view?t=20s)
 
 | Local                                   |
 | --------------------------------------- |
@@ -32,12 +32,12 @@ Video timestamp: [0:25](https://drive.google.com/file/d/1QKH5JE7j4OMeBMHvnfuHc1v
 
 ### Flow chart
 
-Video timestamp: [1:00](https://drive.google.com/file/d/1QKH5JE7j4OMeBMHvnfuHc1vFkho4qb51/view?t=1m)
+Video timestamp: [0:33](https://drive.google.com/file/d/1TBgT_qw0YrHFCb9rnqcEJqJb0XCwNuQB/view?t=33s)
 
 <!-- @startuml
 start
 :User wants to delete a user;
-:User goes to the users page in the eventhos platform;
+:User goes to the users page in the zero-code platform;
 :In the users table the users clicks on the delete button in one of the rows;
 :Pop up with a confirmation message appears;
 switch(User uses one of the action buttons)
@@ -56,7 +56,7 @@ stop
 endswitch
 @enduml  -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=13eTi4ba1dhpVI7Q9QoVrCJW6A8IV2pLE)
+![flow-diagram](https://drive.google.com/uc?export=view&id=19fQaBCxy7mc7DZYifNqjjrqny4wVQGq9)
 
 ## Change history
 

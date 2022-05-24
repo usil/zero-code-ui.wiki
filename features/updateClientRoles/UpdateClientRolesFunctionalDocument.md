@@ -12,11 +12,11 @@ An admin updates the roles of a client.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/15mQ-_XCErP3tHvUKIkq4_hi_SJMRvYlJ/view)
+:video_camera: [full video](https://drive.google.com/file/d/1CpxBi6DhggnWnLHxFlx4uJqVxkBq0gEI/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/15mQ-_XCErP3tHvUKIkq4_hi_SJMRvYlJ/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1CpxBi6DhggnWnLHxFlx4uJqVxkBq0gEI/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/15mQ-_XCErP3tHvUKIkq4_hi
 
 ### User UI Flow
 
-Video timestamp: [0:38](https://drive.google.com/file/d/15mQ-_XCErP3tHvUKIkq4_hi_SJMRvYlJ/view?t=38s)
+Video timestamp: [0:25](https://drive.google.com/file/d/1CpxBi6DhggnWnLHxFlx4uJqVxkBq0gEI/view?t=25s)
 
 | Local                                |
 | ------------------------------------ |
@@ -32,12 +32,12 @@ Video timestamp: [0:38](https://drive.google.com/file/d/15mQ-_XCErP3tHvUKIkq4_hi
 
 ### Flow chart
 
-Video timestamp: [0:55](https://drive.google.com/file/d/15mQ-_XCErP3tHvUKIkq4_hi_SJMRvYlJ/view?t=55s)
+Video timestamp: [0:50](https://drive.google.com/file/d/1CpxBi6DhggnWnLHxFlx4uJqVxkBq0gEI/view?t=50s)
 
 <!-- @startuml
 start
 :User wants to update the roles of one client;
-:User goes to the clients page in the eventhos platform;
+:User goes to the clients page in the zero-code platform;
 :User clicks on the update roles button in one of the table rows;
 :A pop-up appears with a form to update the client roles;
 repeat :Users select a role;
@@ -66,7 +66,7 @@ switch(The user clicks one of the action buttons)
  endswitch
 @enduml  -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1ILoD3zHmSBjoYNtUu7TN6JLGhE2aKP57)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1FqXo92904m5nGm0xwPZThGBd1gEOAHcm)
 
 ## Change history
 

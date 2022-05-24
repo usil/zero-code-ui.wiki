@@ -10,7 +10,7 @@ An admin can delete a user.
 
 ### Go to the users page and in the table click delete user
 
-:video_camera: [guide video](https://drive.google.com/file/d/11v56-VdAdI8HNo_cHEGcLXkqhVlBTIx9/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1f1fESlpNyRdePW2gKJ004m5caWn_93Eg/view?usp=sharing)
 
 ## Redactors
 

@@ -12,11 +12,11 @@ An admin can delete a client.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1BzFBuYBvH04aOi_KQ2tBJXWY9OJ1gVhz/view)
+:video_camera: [full video](https://drive.google.com/file/d/16ayU3ZU_i-zJVruhv8qqIp4vX5yowGp3/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1BzFBuYBvH04aOi_KQ2tBJXWY9OJ1gVhz/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/16ayU3ZU_i-zJVruhv8qqIp4vX5yowGp3/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1BzFBuYBvH04aOi_KQ2tBJXW
 
 ### User UI Flow
 
-Video timestamp: [0:30](https://drive.google.com/file/d/1BzFBuYBvH04aOi_KQ2tBJXWY9OJ1gVhz/view?t=30s)
+Video timestamp: [0:15](https://drive.google.com/file/d/16ayU3ZU_i-zJVruhv8qqIp4vX5yowGp3/view?t=15s)
 
 | Local                                          |
 | ---------------------------------------------- |
@@ -32,12 +32,12 @@ Video timestamp: [0:30](https://drive.google.com/file/d/1BzFBuYBvH04aOi_KQ2tBJXW
 
 ### Flow chart
 
-Video timestamp: [0:55](https://drive.google.com/file/d/1BzFBuYBvH04aOi_KQ2tBJXWY9OJ1gVhz/view?t=55s)
+Video timestamp: [0:30](https://drive.google.com/file/d/16ayU3ZU_i-zJVruhv8qqIp4vX5yowGp3/view?t=30s)
 
 <!--@startuml
 start
 :User wants to delete a client;
-:User goes to the clients page in the eventhos platform;
+:User goes to the clients page in the zero-code platform;
 :In the clients table the users clicks on the delete button in one of the rows;
 :Pop up with a confirmation message appears;
 switch(User uses one of the action buttons)
@@ -56,7 +56,7 @@ stop
 endswitch
 @enduml-->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1_BaxDMInqRt-syFrmki8H6zIB-uPrM74)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1rGA4IAdCbi9gU-P1Kw32ZbUS89zwcu7r)
 
 ## Change history
 

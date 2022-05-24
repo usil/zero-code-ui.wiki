@@ -10,11 +10,7 @@ Edit user information.
 
 ### Go to the users page and in the table click edit user
 
-:video_camera: [guide video](https://drive.google.com/file/d/1_DAy4pOWuWJGOCWzMBqc1ktKeaED8gqo/view?usp=sharing)
-
-### Fill in the form to edit the user
-
-:video_camera: [guide video](https://drive.google.com/file/d/1potrIwWeDFv4Je76TACItu0AQUjGLgCl/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1Sv-26D3eQjhfzGLmyjfc9uZgun6AF-Yh/view?usp=sharing)
 
 ## Redactors
 

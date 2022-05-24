@@ -12,11 +12,11 @@ Edit user information.
 
 ## Full functional video
 
-[full video](https://drive.google.com/file/d/1Cs0gGqShbRJPqCJQUL3qpdH86VlqcQO_/view)
+[full video](https://drive.google.com/file/d/1aO6BbDS5qXftvRbBiGDY8JV5Jq522VE1/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1Cs0gGqShbRJPqCJQUL3qpdH86VlqcQO_/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1aO6BbDS5qXftvRbBiGDY8JV5Jq522VE1/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1Cs0gGqShbRJPqCJQUL3qpdH
 
 ### User UI Flow
 
-Video timestamp: [0:30](https://drive.google.com/file/d/1Cs0gGqShbRJPqCJQUL3qpdH86VlqcQO_/view?t=30s)
+Video timestamp: [0:15](https://drive.google.com/file/d/1aO6BbDS5qXftvRbBiGDY8JV5Jq522VE1/view?t=15s)
 
 | Local                                        |
 | -------------------------------------------- |
@@ -32,12 +32,12 @@ Video timestamp: [0:30](https://drive.google.com/file/d/1Cs0gGqShbRJPqCJQUL3qpdH
 
 ### Flow chart
 
-Video timestamp: [0:45](https://drive.google.com/file/d/1Cs0gGqShbRJPqCJQUL3qpdH86VlqcQO_/view?t=45s)
+Video timestamp: [0:25](https://drive.google.com/file/d/1aO6BbDS5qXftvRbBiGDY8JV5Jq522VE1/view?t=25s)
 
 <!-- @startuml
 start
  :User wants to edit one user;
- :User goes to the users page in eventhos platform;
+ :User goes to the users page in zero-code platform;
  :In the users table list the user clicks on the edit button in one of the rows;
  :A pop up with the form to update the user appears;
  repeat :The user fills in the form;
@@ -60,7 +60,7 @@ start
  endswitch
 @enduml -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1a3a8XkwP1vqamHx9eZ9NmU7-5ooCyxHs)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1FWy2kPXTom30QCxSXkQT57ajo8g9pbj2)
 
 ## Change history
 

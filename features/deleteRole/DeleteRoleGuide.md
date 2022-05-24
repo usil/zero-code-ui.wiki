@@ -10,7 +10,7 @@ An admin can delete a role.
 
 ### Go to the roles page and in the table click delete role
 
-:video_camera: [guide video](https://drive.google.com/file/d/1hOcHqk9HeWrcd6JQHid1bMLAf5d7iiTN/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1LHK7OG5CxvIiBx4GmE8qiG46YpbYxnxQ/view?usp=sharing)
 
 ## Redactors
 

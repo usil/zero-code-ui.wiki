@@ -10,11 +10,7 @@ An admin updates the roles of a user.
 
 ### Go to the users page and in the table click update role
 
-:video_camera: [guide video](https://drive.google.com/file/d/1UShpIzVeVzBloKIQ20xZWOIF56sAzYIo/view?usp=sharing)
-
-### Select the roles and their respective roles
-
-:video_camera: [guide video](https://drive.google.com/file/d/1st1kq_0-Ws8X56eGAyFtEi7prRcBPWNM/view?usp=sharing)
+:video\*camera: [guide video](https://drive.google.com/file/d/1XyWK17bzl7C-OsbXM_FvWN7l6--bAdJa/view?usp=sharing)
 
 ## Redactors
 

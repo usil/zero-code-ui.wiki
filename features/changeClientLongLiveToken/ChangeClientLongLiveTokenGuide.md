@@ -10,7 +10,7 @@ An admin add or remove a long live token from a client.
 
 ### Go to the clients page and in the table click generate long live token
 
-:video_camera: [guide video](https://drive.google.com/file/d/1PgoGMXFy1kccOV_MEw7UxBtFTLopUY5o/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1XUEV9fqjPEfm4itaVGnDIIZkHw9gYeNR/view?usp=sharing)
 
 ## Redactors
 

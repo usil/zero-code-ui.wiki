@@ -12,11 +12,11 @@ An admin can delete a role.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1_OwiUnMDVQ4pEltauziiAYC7v8YU3Zxg/view)
+:video_camera: [full video](https://drive.google.com/file/d/12d7GeuPI1DtpuJXLCDlS85bI7dTFDpfg/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1_OwiUnMDVQ4pEltauziiAYC7v8YU3Zxg/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/12d7GeuPI1DtpuJXLCDlS85bI7dTFDpfg/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1_OwiUnMDVQ4pEltauziiAYC
 
 ### User UI Flow
 
-Video timestamp: [0:40](https://drive.google.com/file/d/1_OwiUnMDVQ4pEltauziiAYC7v8YU3Zxg/view?t=40s)
+Video timestamp: [0:22](https://drive.google.com/file/d/12d7GeuPI1DtpuJXLCDlS85bI7dTFDpfg/view?t=22s)
 
 | Local                                        |
 | -------------------------------------------- |
@@ -32,12 +32,12 @@ Video timestamp: [0:40](https://drive.google.com/file/d/1_OwiUnMDVQ4pEltauziiAYC
 
 ### Flow chart
 
-Video timestamp: [1:00](https://drive.google.com/file/d/1_OwiUnMDVQ4pEltauziiAYC7v8YU3Zxg/view?t=1m)
+Video timestamp: [0:35](https://drive.google.com/file/d/12d7GeuPI1DtpuJXLCDlS85bI7dTFDpfg/view?t=35s)
 
 <!-- @startuml
 start
 :User wants to delete a role;
-:User goes to the roles page in the eventhos platform;
+:User goes to the roles page in the zero-code platform;
 :In the roles table the users clicks on the delete button in one of the rows;
 :Pop up with a confirmation message appears;
 switch(User uses one of the action buttons)
@@ -56,7 +56,7 @@ stop
 endswitch
 @enduml -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1pgOWL6gRj6Df1y_fFSAODWKARBym4MK_)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1Rl4Jx5KxsjdnFmiw1pGplrDzcXsPs4Oq)
 
 ## Change history
 

@@ -10,7 +10,7 @@ An admin can revoke a client access.
 
 ### Go to the clients page and in the table click revoke client
 
-:video_camera: [guide video](https://drive.google.com/file/d/1oUOV4WlmL0d9ER4iVtk_rI3qgwC5K9__/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1FYGgyTcqmK4XdFNpqNIR1eWd2ExWIYrr/view?usp=sharing)
 
 ## Redactors
 

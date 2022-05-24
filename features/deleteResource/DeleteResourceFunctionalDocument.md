@@ -12,11 +12,11 @@ An admin can delete an application resource.
 
 ## Full functional video
 
-[full video](https://drive.google.com/file/d/1XmdVmFSdGZTbu7P4JNgMP2au7sXovam_/view)
+[full video](https://drive.google.com/file/d/1bHgDdGSpSmfFFHMNrmOwcAIf2eT_WDm3/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1XmdVmFSdGZTbu7P4JNgMP2au7sXovam_/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1bHgDdGSpSmfFFHMNrmOwcAIf2eT_WDm3/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1XmdVmFSdGZTbu7P4JNgMP2a
 
 ### User UI Flow
 
-Video timestamp: [0:30](https://drive.google.com/file/d/1XmdVmFSdGZTbu7P4JNgMP2au7sXovam_/view?t=30s)
+Video timestamp: [0:20](https://drive.google.com/file/d/1bHgDdGSpSmfFFHMNrmOwcAIf2eT_WDm3/view?t=20s)
 
 | Local                                   |
 | --------------------------------------- |
@@ -32,12 +32,12 @@ Video timestamp: [0:30](https://drive.google.com/file/d/1XmdVmFSdGZTbu7P4JNgMP2a
 
 ### Flow chart
 
-Video timestamp: [0:45](https://drive.google.com/file/d/1XmdVmFSdGZTbu7P4JNgMP2au7sXovam_/view?t=45s)
+Video timestamp: [0:45](https://drive.google.com/file/d/1bHgDdGSpSmfFFHMNrmOwcAIf2eT_WDm3/view?t=45s)
 
 <!-- @startuml
 start
 :User wants to delete an application resource;
-:User goes to the application resources page in the eventhos platform;
+:User goes to the application resources page in the zero-code platform;
 :In the application resources table the users clicks on the delete button in one of the rows;
 :Pop up with a confirmation message appears;
 switch(User uses one of the action buttons)
@@ -56,7 +56,7 @@ stop
 endswitch
 @enduml -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1_lm3bJIoR1wGatd-9jF0JDnlWIk6vKtQ)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1tL1wfEImNH8j8S0I0mhvGbCPPKh3FEVl)
 
 ## Change history
 

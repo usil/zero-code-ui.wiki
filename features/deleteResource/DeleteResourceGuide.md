@@ -10,7 +10,7 @@ An admin can delete an application resource.
 
 ### Go to the application resource page and in the table click delete resource
 
-:video_camera: [guide video](https://drive.google.com/file/d/1Zv0fliZO-njyIaOMVTNaVdtVN9uPxcHX/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/18mF85YYd6eolVBBMdYrAB7QKQ3YTzoXx/view?usp=sharing)
 
 ## Redactors
 

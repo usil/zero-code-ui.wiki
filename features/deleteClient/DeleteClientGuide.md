@@ -10,7 +10,7 @@ An admin can delete a client.
 
 ### Go to the clients page and in the table click delete client
 
-:video_camera: [guide video](https://drive.google.com/file/d/1zq6DopmAuUBfcMRP3PQpeIqUvRrYQP2S/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1GNCw5RdX5rlxiD72d4N0iCNxX5OaW4-d/view?usp=sharing)
 
 ## Redactors
 

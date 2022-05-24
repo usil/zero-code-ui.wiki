@@ -12,11 +12,11 @@ An admin add or remove a long live token from a client.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1fxFKvQ4c8L8Eb0P2dZu2R5HS3Vj122vc/view?usp=sharing)
+:video_camera: [full video](https://drive.google.com/file/d/1PcxaWevjAA5J2x9lqhDw8HWVDgzS8b3z/view)
 
 ### Authorization
 
-Video timestamp: [0:10](https://drive.google.com/file/d/1fxFKvQ4c8L8Eb0P2dZu2R5HS3Vj122vc/view?t=10s)
+Video timestamp: [0:10](https://drive.google.com/file/d/1PcxaWevjAA5J2x9lqhDw8HWVDgzS8b3z/view?t=10s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:10](https://drive.google.com/file/d/1fxFKvQ4c8L8Eb0P2dZu2R5H
 
 ### User UI Flow
 
-Video timestamp: [0:35](https://drive.google.com/file/d/1fxFKvQ4c8L8Eb0P2dZu2R5HS3Vj122vc/view?t=35s)
+Video timestamp: [0:25](https://drive.google.com/file/d/1PcxaWevjAA5J2x9lqhDw8HWVDgzS8b3z/view?t=25s)
 
 | Local                                          |
 | ---------------------------------------------- |
@@ -32,9 +32,25 @@ Video timestamp: [0:35](https://drive.google.com/file/d/1fxFKvQ4c8L8Eb0P2dZu2R5H
 
 ### Flow chart
 
-Video timestamp: [1:00](https://drive.google.com/file/d/1fxFKvQ4c8L8Eb0P2dZu2R5HS3Vj122vc/view?t=1m)
+Video timestamp: [0:40](https://drive.google.com/file/d/1PcxaWevjAA5J2x9lqhDw8HWVDgzS8b3z/view?t=40s)
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1To_O1cyiHcyGypZ3tUGPRDQ9o6t_AC-O)
+<!--
+@startuml
+start
+:User clicks on the fifth column button of the clients table;
+if(It has a generated long live token?) then (no)
+:Calls the api generate token;
+:Button changes to "Remove long live token";
+:Pop-up with the generated token appears;
+else (yes)
+:Calls api to remove token;
+:Button changes to "Generate long live token";
+endif
+stop
+@enduml
+-->
+
+![flow-diagram](https://drive.google.com/uc?export=view&id=1b3JBDfvro5v5rIS7TCYBXluVKncDb1yq)
 
 ## Change history
 

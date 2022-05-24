@@ -12,11 +12,11 @@ An admin updates the roles of a user.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1a1zgKerEDfVRM7zWGD5Il9fOVR9vaz4I/view)
+:video_camera: [full video](https://drive.google.com/file/d/1pMG3DFLAwvEd4hmDaHOeI0jYMGMjvDai/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1a1zgKerEDfVRM7zWGD5Il9fOVR9vaz4I/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1pMG3DFLAwvEd4hmDaHOeI0jYMGMjvDai/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1a1zgKerEDfVRM7zWGD5Il9f
 
 ### User UI Flow
 
-Video timestamp: [0:33](https://drive.google.com/file/d/1a1zgKerEDfVRM7zWGD5Il9fOVR9vaz4I/view?t=33s)
+Video timestamp: [0:15](https://drive.google.com/file/d/1pMG3DFLAwvEd4hmDaHOeI0jYMGMjvDai/view?t=15s)
 
 | Local                              |
 | ---------------------------------- |
@@ -32,12 +32,12 @@ Video timestamp: [0:33](https://drive.google.com/file/d/1a1zgKerEDfVRM7zWGD5Il9f
 
 ### Flow chart
 
-Video timestamp: [0:55](https://drive.google.com/file/d/1a1zgKerEDfVRM7zWGD5Il9fOVR9vaz4I/view?t=55s)
+Video timestamp: [0:30](https://drive.google.com/file/d/1pMG3DFLAwvEd4hmDaHOeI0jYMGMjvDai/view?t=30s)
 
 <!-- @startuml
 start
 :User wants to update the roles of one user;
-:User goes to the users page in the eventhos platform;
+:User goes to the users page in the zero-code platform;
 :User clicks on the update roles button in one of the table rows;
 :A pop-up appears with a form to update the user roles;
 repeat :Users select a role;
@@ -66,7 +66,7 @@ switch(The user clicks one of the action buttons)
  endswitch
 @enduml  -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1BtYVWk49Mw8-jj3ecMOqs9Zj1Gk9BLfQ)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1_BOKWLZXub2pbjMACCIlcnjA3PPg0UUx)
 
 ## Change history
 

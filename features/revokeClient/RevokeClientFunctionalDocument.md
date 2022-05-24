@@ -12,11 +12,11 @@ An admin can revoke a client access.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1RPs03R5dTI1QOEKJvNHJuJ9QhlOOZNPh/view)
+:video_camera: [full video](https://drive.google.com/file/d/1T5RavId3l2PPQ5q9ZAJhYAhSovq0bQDl/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1RPs03R5dTI1QOEKJvNHJuJ9QhlOOZNPh/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1T5RavId3l2PPQ5q9ZAJhYAhSovq0bQDl/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1RPs03R5dTI1QOEKJvNHJuJ9
 
 ### User UI Flow
 
-Video timestamp: [0:35](https://drive.google.com/file/d/1RPs03R5dTI1QOEKJvNHJuJ9QhlOOZNPh/view?t=35s)
+Video timestamp: [0:25](https://drive.google.com/file/d/1T5RavId3l2PPQ5q9ZAJhYAhSovq0bQDl/view?t=25s)
 
 | Local                                |
 | ------------------------------------ |
@@ -32,12 +32,12 @@ Video timestamp: [0:35](https://drive.google.com/file/d/1RPs03R5dTI1QOEKJvNHJuJ9
 
 ### Flow chart
 
-Video timestamp: [0:50](https://drive.google.com/file/d/1RPs03R5dTI1QOEKJvNHJuJ9QhlOOZNPh/view?t=50s)
+Video timestamp: [0:50](https://drive.google.com/file/d/1T5RavId3l2PPQ5q9ZAJhYAhSovq0bQDl/view?t=50s)
 
 <!-- @startuml
 start
 :User wants to revoke a client access;
-:User goes to the clients page in the eventhos platform;
+:User goes to the clients page in the zero-code platform;
 switch(In the clients table the users clicks on the button)
 case(Revoke button)
  :The revoke endpoint gets called with the options to revoke;
@@ -48,7 +48,7 @@ endswitch
 stop
 @enduml -->
 
-![flow-diagram](https://drive.google.com/uc?export=view&id=1XK0skU2PRK0FBwFaQMTA__7PVjoHzCrb)
+![flow-diagram](https://drive.google.com/uc?export=view&id=1XDneycHE4GC26No6wL_7OeOswYuCL2BY)
 
 ## Change history
 
