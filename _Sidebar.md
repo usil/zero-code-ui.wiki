@@ -1,4 +1,4 @@
-# Eventhos
+# Zero-code
 
 - [[Home]]
 
