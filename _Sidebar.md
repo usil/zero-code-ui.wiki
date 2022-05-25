@@ -62,19 +62,16 @@
 - Delete user
   - [[DeleteUserGuide]]
   - [[DeleteUserFunctionalDocument]]
-- Create producer system form
-  - [[CreateProducerSystemGuide]]
-  - [[CreateProducerSystemFunctionalDocument]]
-- Create producer system form
+- View swagger
   - [[ViewSwaggerGuide]]
   - [[ViewSwaggerFunctionalDocument]]
-- Create producer system form
+- View data and metadata
   - [[ViewMetadataAndDataGuide]]
   - [[ViewMetadataAndDataFunctionalDocument]]
-- Create producer system form
+- Refresh endpoints
   - [[RefreshEndpointsGuide]]
   - [[RefreshEndpointsFunctionalDocument]]
-- Create producer system form
+- Execute raw query
   - [[ExecuteRawQueryGuide]]
   - [[ExecuteRawQueryFunctionalDocument]]
 
