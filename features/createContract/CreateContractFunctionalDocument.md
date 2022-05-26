@@ -28,7 +28,7 @@ Video timestamp: [0:30](https://drive.google.com/file/d/1t80VTAoj4iRgNPvVGX15drc
 
 | Local                                      |
 | ------------------------------------------ |
-| `http://localhost:4200/dashboard/contract` |
+| `http://localhost:2112/dashboard/contract` |
 
 ### Flow chart
 

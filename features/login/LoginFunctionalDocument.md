@@ -24,7 +24,7 @@ Video timestamp: [0:20](https://drive.google.com/file/d/190Z1MwKfhgR4EnHtm7mlwpD
 
 | Local                         |
 | ----------------------------- |
-| `http://localhost:4200/login` |
+| `http://localhost:2112/login` |
 
 ### Flow chart
 

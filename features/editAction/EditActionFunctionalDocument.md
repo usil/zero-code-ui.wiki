@@ -28,8 +28,8 @@ Video timestamp: [0:25](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5Rcgj
 
 | Step | Local                                                             |
 | ---- | ----------------------------------------------------------------- |
-| 01   | `http://localhost:4200/dashboard/action`                          |
-| 02   | `http://localhost:4200/dashboard/action/edit?actionId=<actionId>` |
+| 01   | `http://localhost:2112/dashboard/action`                          |
+| 02   | `http://localhost:2112/dashboard/action/edit?actionId=<actionId>` |
 
 ### Flow chart
 

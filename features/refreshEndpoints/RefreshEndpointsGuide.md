@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name |
 | :----------- | :-------- | :---------- | :----------- | :----------- |
-| zero-code-ui | admin     | feature_001 | web          | login form   |
+| zero-code-ui | admin     | feature_020 | web          | login form   |
 
 Refresh endpoints to be able to access the endpoints.
 

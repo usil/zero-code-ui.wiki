@@ -22,9 +22,9 @@ Video timestamp: [0:10](https://drive.google.com/file/d/18Es6us7rJ_RwPpNyk_idAqn
 
 Video timestamp: [0:35](https://drive.google.com/file/d/18Es6us7rJ_RwPpNyk_idAqnY5fPEAcaA/view?t=35s)
 
-| Local                         |
-| ----------------------------- |
-| `http://localhost:4200/login` |
+| Local                                                |
+| ---------------------------------------------------- |
+| `http://localhost:2112/dashboard/table/<table_name>` |
 
 ### Flow chart
 

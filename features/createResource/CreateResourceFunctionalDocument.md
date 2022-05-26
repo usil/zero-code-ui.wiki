@@ -28,7 +28,7 @@ Video timestamp: [0:15](https://drive.google.com/file/d/1Cab9sPFwuTNUB3p0AsMlVbI
 
 | Local                                           |
 | ----------------------------------------------- |
-| `http://localhost:4200/dashboard/auth/resource` |
+| `http://localhost:2112/dashboard/auth/resource` |
 
 ### Flow chart
 
